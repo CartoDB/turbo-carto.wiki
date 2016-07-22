@@ -41,3 +41,31 @@ Awesome examples go here!
     
 }
 ```
+
+### Multi-Scale `marker-width`
+
+
+
+#### TurboCarto
+```
+#layer {
+  marker-width: ramp([dn], 5, 8, quantiles,7);
+  marker-fill:#777f7f;
+  marker-fill-opacity: 0.8;
+  marker-allow-overlap: true;
+  marker-line-width: 0;
+  marker-line-color: #fff;
+  marker-line-opacity: 1;
+  
+  
+  [zoom<=2]{marker-width: 2.5;}
+  
+  [zoom=3]{
+    marker-width: ramp([dn], 2, 4, quantiles,7);
+  }
+  
+  [zoom>=6]{
+   marker-width: ramp([dn], 10, 16,quantiles,7);
+  }
+}
+```
