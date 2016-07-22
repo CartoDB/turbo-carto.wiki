@@ -1,5 +1,8 @@
 Awesome examples go here!
 
+- [Value by Alpha](https://github.com/CartoDB/turbo-carto/wiki/Example-Maps#value-by-alpha)
+- [Multi-Scale Marker Width](https://github.com/CartoDB/turbo-carto/wiki/Example-Maps#multi-scale-marker-width)
+
 ### Value by Alpha
 
 - uses `polygon-opacity` to ramp transparency from a starting color
