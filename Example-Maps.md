@@ -44,7 +44,9 @@ Awesome examples go here!
 
 ### Multi-Scale `marker-width`
 
+![screen shot 2016-07-22 at 2 27 03 pm](https://cloud.githubusercontent.com/assets/1566273/17070319/6e3ffd86-5018-11e6-8c3a-2234fbcec0e8.png)
 
+https://team.carto.com/u/mamataakella/builder/84984356-502f-11e6-9205-0ecd1babdde5/embed
 
 #### TurboCarto
 ```
