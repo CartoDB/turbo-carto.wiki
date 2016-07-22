@@ -78,7 +78,7 @@ https://team.carto.com/u/mamataakella/builder/84984356-502f-11e6-9205-0ecd1babdd
 
 ### Expanding the Ramp
 
-![screen shot 2016-07-22 at 3 01 46 pm](https://cloud.githubusercontent.com/assets/1566273/17071193/47827944-501d-11e6-8981-67f69a2b7206.png)
+![screen shot 2016-07-22 at 3 07 16 pm](https://cloud.githubusercontent.com/assets/1566273/17071314/06dc8fdc-501e-11e6-8293-1696968c45b9.png)
 
 #### TurboCarto
 ```
