@@ -2,6 +2,7 @@ Awesome examples go here!
 
 - [Value by Alpha](https://github.com/CartoDB/turbo-carto/wiki/Example-Maps#value-by-alpha)
 - [Multi-Scale Marker Width](https://github.com/CartoDB/turbo-carto/wiki/Example-Maps#multi-scale-marker-width)
+- [Expanding the Ramp](https://github.com/CartoDB/turbo-carto/wiki/Example-Maps#expanding-the-ramp)
 
 ### Value by Alpha
 
@@ -72,5 +73,50 @@ https://team.carto.com/u/mamataakella/builder/84984356-502f-11e6-9205-0ecd1babdd
   [zoom>=6]{
    marker-width: ramp([dn], 10, 16,quantiles,7);
   }
+}
+```
+
+### Expanding the Ramp
+
+![screen shot 2016-07-22 at 3 01 46 pm](https://cloud.githubusercontent.com/assets/1566273/17071193/47827944-501d-11e6-8981-67f69a2b7206.png)
+
+#### TurboCarto
+```
+#layer {
+  
+  marker-width: 3.5;
+  marker-allow-overlap: true;
+  marker-line-width: 0;
+  marker-line-color: #ffda8d;
+  marker-line-opacity: 1;
+  
+  marker-fill: 
+  ramp([dn], 
+    (
+    #23284e,
+    #273660,
+    #294570,
+    #2a557d,
+    #2b6588,
+    #2c768f,
+    #2f8794,
+    #339796,
+    #39a796,
+    #42b595,
+    #4ec294,
+    #5ecd93,
+    #70d794,
+    #84df97,
+    #9ae59d,
+    #b1eba7,
+    #c8efb6,
+    #ddf4ca,
+    #f0f8e2
+    )
+  );
+  
+  [zoom<=2]{marker-width:2.5;}
+  [zoom>=4]{marker-width: 4.5;}
+  [zoom>=4]{marker-width: 5.5;}
 }
 ```
