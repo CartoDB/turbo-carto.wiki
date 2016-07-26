@@ -29,6 +29,30 @@ Awesome examples go here!
 
 ## Numeric
 
+### Redundant Symbology
+
+- In the map below, we are using `marker-width`, `marker-fill`, and `marker-line-width` to reinforce larger and smaller magnitude earthquakes. For each style property, we are using the `mag` attribute with manually defined class breaks `>-=` to `1,2,3,4,5,6,7,8`
+
+<img width="1279" alt="screen shot 2016-07-26 at 4 47 49 pm" src="https://cloud.githubusercontent.com/assets/1566273/17158039/becfd4de-5350-11e6-9111-11078bdb4a0f.png">
+
+#### TurboCarto
+```
+#layer {
+  
+    marker-fill: ramp([mag],cartocolor(SunsetDark),(1,2,3,4,5,6,7,8),>=);
+    marker-width: ramp([mag],range(5,15),(1,2,3,4,5,6,7,8),>=);
+    marker-fill-opacity: 0.9;
+  
+    marker-line-color:#fff;
+    marker-line-width: ramp([mag],range(0.5,2),(1,2,3,4,5,6,7,8),>=);
+  
+    marker-line-opacity: 1;
+    marker-placement: point;
+    marker-type: ellipse;
+    marker-allow-overlap: true;    
+}
+```
+
 ### Size Marker by Value
 
 #### Manual Classification
