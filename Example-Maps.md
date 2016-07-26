@@ -4,6 +4,39 @@ Awesome examples go here!
 - [Multi-Scale Marker Width](https://github.com/CartoDB/turbo-carto/wiki/Example-Maps#multi-scale-marker-width)
 - [Expanding the Ramp](https://github.com/CartoDB/turbo-carto/wiki/Example-Maps#expanding-the-ramp)
 
+## Category
+
+### Highlight One Cateogry
+
+- In the example below, we want to highlight any point categorized as `Private room` with red and color everything else gray to do this, we'll use the `marker-fill` property
+
+![screen shot 2016-07-25 at 4 43 10 pm](https://cloud.githubusercontent.com/assets/1566273/17120025/e78ef01e-5286-11e6-9d00-9d50c3a20f82.png)
+
+#### TurboCarto
+```
+#layer {
+    marker-fill-opacity: 0.9;
+    marker-line-color: #fff;
+    marker-line-width: 1;
+    marker-line-opacity: 1;
+    marker-placement: point;
+    marker-type: ellipse;
+    marker-allow-overlap: true;
+    marker-width: 7;
+    marker-fill: ramp([room_type],(gray,red),("Private room"));
+}
+```
+
+## Numeric
+
+### Size Marker by Value
+
+#### Manual Classification
+
+- In the map below, we have manually defined 7 classes and are using the `mapping` property `>=` which is greater than or equal to
+
+## Advanced
+
 ### Value by Alpha
 
 - uses `polygon-opacity` to ramp transparency from a starting color
